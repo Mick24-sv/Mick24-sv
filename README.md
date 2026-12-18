@@ -100,9 +100,9 @@ I'm **Mick Daniel Morales**, a full-stack developer building web and mobile expe
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mick24-sv/Mick24-sv/f3f63b4e3e6ed99b974029b5c0357a4e2657fa58/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mick24-sv/Mick24-sv/f3f63b4e3e6ed99b974029b5c0357a4e2657fa58/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/Mick24-sv/Mick24-sv/f3f63b4e3e6ed99b974029b5c0357a4e2657fa58/github-contribution-grid-snake.svg" alt="Animated snake moving across my GitHub contribution calendar" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mick24-sv/Mick24-sv/40763bb441567afe05f0692d23ad474d210158b1/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mick24-sv/Mick24-sv/40763bb441567afe05f0692d23ad474d210158b1/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/Mick24-sv/Mick24-sv/40763bb441567afe05f0692d23ad474d210158b1/github-contribution-grid-snake.svg" alt="Animated snake moving across my GitHub contribution calendar" width="100%" />
 </picture>
 
 [View the source contribution calendar](https://github.com/Mick24-sv?tab=overview) | Refreshes every 12 hours and after pushes to this profile repository. Colors represent GitHub contribution levels; the animation repeats the same calendar.
